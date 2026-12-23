@@ -1,61 +1,69 @@
-<!-- Profile README for raghaviA-62 -->
+<div align="center">
 
-<h1 align="center">Hi there, I'm Raghavikasini A 👋</h1>
-<h3 align="center">AI & Data Science Undergraduate | Python Developer | Aspiring AI Engineer</h3>
+# Raghavikasini A
 
-<p align="center">
-  <a href="https://github.com/raghaviA-62">
-    <img src="https://img.shields.io/badge/GitHub-raghaviA--62-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Applied%20AI%20%26%20Backend-blue?style=for-the-badge" alt="Focus: Applied AI and Backend" />
-</p>
+### AI & Data Science Undergraduate · Python Developer · Aspiring AI Engineer
 
-## About me
+Building practical software and AI-powered applications with a focus on backend development and real-world problem solving.
 
-- 🎓 B.E. student in **Artificial Intelligence & Data Science** at East West Institute of Technology, Bengaluru.
-- 💻 Interested in building practical applications with **Python, backend development, and AI**.
-- 🌱 Currently strengthening my skills in software engineering, databases, and applied machine learning.
-- 🤝 Enjoy collaborating with teams, learning new technologies, and turning ideas into useful products.
-- 🏅 Completed the **Infosys Springboard Internship 7.0** .
+[![GitHub](https://img.shields.io/badge/GitHub-raghaviA--62-181717?style=flat-square&logo=github)](https://github.com/raghaviA-62)
+[![Focus](https://img.shields.io/badge/Focus-Applied%20AI%20%7C%20Backend-356859?style=flat-square)](#what-i-work-on)
 
-## Technical skills
+</div>
+
+---
+
+## About
+
+I'm pursuing a B.E. in **Artificial Intelligence & Data Science** at **East West Institute of Technology, Bengaluru**. I enjoy learning by building — from backend APIs and database-driven applications to AI-assisted tools that solve practical problems.
+
+- Completed **Infosys Springboard Internship 7.0**.
+- Interested in applied AI, Generative AI, backend engineering, and data-driven products.
+- Value continuous learning, collaboration, and writing maintainable code.
+
+## Technical toolkit
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, PHP, SQL |
-| Backend & APIs | FastAPI, Flask |
+| Languages | Python, PHP, SQL |
+| Backend | FastAPI, Flask |
 | Databases | PostgreSQL, MySQL |
 | AI & Data | Machine Learning, NLP, Semantic Search, Generative AI |
 | Tools | Git, GitHub, VS Code |
 
-## Featured projects
+## Selected projects
 
-### [Pathway – AI-Powered Internship Recommendation Platform](https://github.com/raghaviA-62/Pathway-AI-Internship-Recommendation)
-A career companion designed to help students discover relevant internships through semantic search and AI-powered matching. Includes resume parsing, match scores, and career-support features.
+### 🌿 [Krushi Mitra — Smart Farming Assistant](https://github.com/raghaviA-62/Krushi-Mitra)
+A farming and marketplace platform with farmer, buyer, and admin workflows. Includes farm and crop records, weather advisories, produce listings, order management, and optional AI-assisted farming features.
 
-**Built with:** Python, FastAPI, PostgreSQL, SQLAlchemy
+**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · JavaScript
 
-### [Movie Recommendation System](https://github.com/raghaviA-62/movie-recommendation-system)
-A movie recommendation application that uses facial emotion detection to suggest movies based on a user's mood, with a PHP and MySQL web interface.
+### 🎯 [Pathway — AI Internship Recommendation Platform](https://github.com/raghaviA-62/Pathway-AI-Internship-Recommendation)
+A career companion that helps students explore relevant internships using semantic search and AI-powered matching, with resume parsing and match scores.
 
-**Built with:** PHP, MySQL, Python-based emotion detection components
+**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy
 
-## Areas I'm exploring
+### 🎬 [Movie Recommendation System](https://github.com/raghaviA-62/movie-recommendation-system)
+A movie recommendation application that suggests films based on facial emotion detection, with a PHP and MySQL web interface.
 
-- Applied AI and Generative AI
-- Backend engineering and REST API development
-- Machine learning and natural language processing
-- Building reliable, user-focused software products
+**Stack:** PHP · MySQL · Emotion-detection components
 
-## GitHub activity
+## What I'm working on
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raghaviA-62&show_icons=true&hide_title=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghaviA-62&layout=compact&langs_count=6" alt="Most used languages" />
-</p>
+- Strengthening Python, SQL, data structures, and backend development.
+- Exploring practical applications of AI and natural language processing.
+- Improving project quality through documentation, clean code, and collaboration.
+
+## GitHub
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=raghaviA-62&show_icons=true&hide_title=true&rank_icon=github&hide_border=true)
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Always learning, building, and improving — one project at a time.</i>
-</p>
+<div align="center">
+  <sub>Learn continuously · Build thoughtfully · Grow through collaboration</sub>
+</div>
