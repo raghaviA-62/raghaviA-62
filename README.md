@@ -16,7 +16,7 @@
 - 💻 Interested in building practical applications with **Python, backend development, and AI**.
 - 🌱 Currently strengthening my skills in software engineering, databases, and applied machine learning.
 - 🤝 Enjoy collaborating with teams, learning new technologies, and turning ideas into useful products.
-- 🏅 Completed the **Infosys Springboard Internship 7.0** and pursued Generative AI learning.
+- 🏅 Completed the **Infosys Springboard Internship 7.0** .
 
 ## Technical skills
 
